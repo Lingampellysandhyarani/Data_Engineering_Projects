@@ -33,11 +33,7 @@ The project uses four synthetic CSV datasets covering January to June 2026.
 
 **Total Source Records: 7,118**
 
-## 🏗️ Solution Architecture
-
 The project follows the Medallion Architecture with three data processing layers.
-
-![Hospital Patient Flow Pipeline Architecture](Pipeline.png)
 
 ### 1. Bronze Layer – Raw Data Ingestion
 
